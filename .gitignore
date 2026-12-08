@@ -5,7 +5,6 @@ temp
 *.pyc
 __pycache__
 
-.gitignore
 a
 a_*
 a-*
